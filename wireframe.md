@@ -1,6 +1,6 @@
 # Magic Yathzee
 
-__The core idea:__ _Weclome to the mind-reset game of Magic Yathzee!
+__The core idea:__ _Welcome to the mind-reset game of Magic Yathzee!
 Our game seeks to provide a cool down, mood turn around, taste of entertainment.
 The combo of rationing and rules from the most prominent fortune games_
 
