@@ -10,23 +10,15 @@ const dice3 = document.getElementById("box3")
 const dice4 = document.getElementById("box4")
 const dice5 = document.getElementById("box5")
 
-// dice1.src = "./Assets/dice-side-no.5.png"
-
+const diceArray =[dice1, dice2, dice3, dice4, dice5]
 const rollDice = ()=>{
-    diceIdx = Math.floor(Math.random()*dice.length)
-    console.log(Math.floor(Math.random()*dice.length))
-    dice1.src = dice[diceIdx]
-    console.log(dice1.src)
+    diceArray.forEach((die) => {
+     let dieValue = Math.floor(Math.random()*dice.length)
+     die.src = dice[dieValue]
+    console.log(die)
+    })
 };
 
-
-const rollAllDice= ()=>{
-    rollDice()
-    rollDice()
-    rollDice()
-    rollDice()
-    rollDice()
-}
 
 //Catched References
 const spinButtonElement= document.querySelector("#button")
@@ -39,9 +31,10 @@ let numberOfSpins= 14
 //EventListeners
 spinButtonElement.addEventListener('click', () => {
     numberOfSpins--
-    rollAllDice()
+    rollDice()
     numberOfSpinsElement.innerHTML = numberOfSpins
     if (numberOfSpins===0) {
         zeroNumbersElement.innerHTML = "Better Luck Next Time!"
+        spinButtonElement.disabled = true
     }
   });
