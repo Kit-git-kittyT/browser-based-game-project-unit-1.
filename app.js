@@ -16,6 +16,9 @@ const dice3 = document.getElementById("box3")
 const dice4 = document.getElementById("box4")
 const dice5 = document.getElementById("box5")
 
+const scoreElement = document.getElementById("value")
+let score = 0
+
 const diceArray =[dice1, dice2, dice3, dice4, dice5]
 const rollDice = ()=>{
     matchingDice = []
@@ -26,17 +29,36 @@ const rollDice = ()=>{
      let dieValue = Math.floor(Math.random()*dice.length)
      diceValueArray.push(dieValue+1)
      die.src = dice[dieValue]
-    // const matchingDice = diceValueArray.reduce((acc, item) => {
-    //     acc[item] = (acc[item] || 0) + 1
-    //     // if (acc[item] === 2) {
-    //     //     console.log('number of spins before adding', numberOfSpins)
-    //     //     numberOfSpins++
-    //     // }
-    //     matchingPairs()
-    //     return acc
-    // }, {})
-    matchingPairs()
+    matchingPairs(diceValueArray)
     })
+
+    const pairs = matchingPairs(diceValueArray);
+    const triples = matchingTriple(diceValueArray);
+    const fours = matchingFour(diceValueArray);
+    //const yathzee = matchingYathzee(diceValueArray);
+
+    if (fours.length > 0) {
+        score += 4;
+        scoreElement.innerHTML = score
+        console.log(`Found a four. +${score} points!`);
+    } else if (triples.length > 0 && pairs.length > 0) {
+        score += 3;
+        scoreElement.innerHTML = score
+        console.log(`Found a triple and a pair. +${score} points!`);
+    } else if (triples.length > 0) {
+        score += 1;
+        scoreElement.innerHTML = score
+        console.log(`Found a triple. +${score} points!`);
+    } else if (pairs.length > 1) {
+        // 2 points for every matching pair
+        const pointsEarned = pairs.length * 1;
+        score += pointsEarned;
+        scoreElement.innerHTML = score
+        console.log(`Found ${pairs.length} matching pair(s). +${pointsEarned} points!`);
+    } else {
+        console.log('No matching pairs this roll.');
+    }
+
 };
 
 function matchingPairs(diceValueArray) {
@@ -44,8 +66,23 @@ function matchingPairs(diceValueArray) {
         acc[item] = (acc[item] || 0) + 1
         return acc
     }, {})
-    console.log(counts)
     return Object.keys(counts).filter(key => counts[key] >= 2).map(Number)
+}
+
+function matchingTriple(diceValueArray) {
+    const counts = diceValueArray.reduce((acc, item) => {
+        acc[item] = (acc[item] || 0) + 1
+        return acc
+    }, {})
+    return Object.keys(counts).filter(key => counts[key] >= 3).map(Number)
+}
+
+function matchingFour(diceValueArray) {
+    const counts = diceValueArray.reduce((acc, item) => {
+        acc[item] = (acc[item] || 0) + 1
+        return acc
+    }, {})
+    return Object.keys(counts).filter(key => counts[key] >= 4).map(Number)
 }
 
 //Scoring 
@@ -59,3 +96,4 @@ spinButtonElement.addEventListener('click', () => {
         spinButtonElement.disabled = true
     }
   });
+
