@@ -35,13 +35,17 @@ const rollDice = ()=>{
     const pairs = matchingPairs(diceValueArray);
     const triples = matchingTriple(diceValueArray);
     const fours = matchingFour(diceValueArray);
-    //const yathzee = matchingYathzee(diceValueArray);
+    const yathzee = matchingYathzee(diceValueArray);
 
-    if (fours.length > 0) {
+    if (yathzee.length > 0) {
+        score += 6;
+        scoreElement.innerHTML = score
+        console.log(`Found a yathzee. +${score} points!`);
+    } else if (fours.length > 0) {
         score += 4;
         scoreElement.innerHTML = score
         console.log(`Found a four. +${score} points!`);
-    } else if (triples.length > 0 && pairs.length > 0) {
+    } else if (triples.length > 0 && pairs.length > 1) {
         score += 3;
         scoreElement.innerHTML = score
         console.log(`Found a triple and a pair. +${score} points!`);
@@ -55,8 +59,13 @@ const rollDice = ()=>{
         score += pointsEarned;
         scoreElement.innerHTML = score
         console.log(`Found ${pairs.length} matching pair(s). +${pointsEarned} points!`);
+    } else if (pairs.length ===1) {
+        const newSpin = pairs.length ;
+        numberOfSpins ++ 
+        numberOfSpinsElement.innerHTML = spin
+        console.log(`Extra ${pairs.length} spin +${newSpin} spin`)
     } else {
-        console.log('No matching pairs this roll.');
+        console.log('No matching this roll.');
     }
 
 };
@@ -85,15 +94,27 @@ function matchingFour(diceValueArray) {
     return Object.keys(counts).filter(key => counts[key] >= 4).map(Number)
 }
 
-//Scoring 
+function matchingYathzee(diceValueArray) {
+    const counts = diceValueArray.reduce((acc, item) => {
+        acc[item] = (acc[item] || 0) + 1
+        return acc
+    }, {})
+    return Object.keys(counts).filter(key => counts[key] >= 5).map(Number)
+}
+//Final Outcome
 
 //EventListeners
 spinButtonElement.addEventListener('click', () => {
     rollDice()
-    numberOfSpinsElement.innerHTML = numberOfSpins
-    if (numberOfSpins===0) {
+        numberOfSpinsElement.innerHTML = numberOfSpins
+    if (numberOfSpins===0){
         zeroNumbersElement.innerHTML = "Better Luck Next Time!"
-        spinButtonElement.disabled = true
-    }
-  });
+        spinButtonElement.disabled = true};
+});
 
+   // }else if ((numberOfSpins ===0) && (score > 21)){
+            //zeroNumbersElement.innerHTML = "You are onto a lucky charm today";&& (score < 21)
+   // }else ((numberOfSpins===0) && (score = 21))
+       // zeroNumbersElement.innerHTML = "See the World through a new lense - Discover the ancient symbols";
+       
+       
