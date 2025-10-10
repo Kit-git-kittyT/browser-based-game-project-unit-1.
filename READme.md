@@ -12,6 +12,13 @@ and you ought to glance into the world of unseen.__
 ## Game Description:
 The prime idea is to catch the luck in a moment rolled out by the spin. Based on the set of rules, fundamentally depicting a vary of different fortune games, this game is intended to be a real entertainer. There will be some glimpses of yathzees, poker and blackjack, and all of that in an interface of a slot machine. Some may say a real 'rodeo'!? Well, this game is intended to challenge expectation, as any of its kind; whatsoever the principles of progress in the game and generation of a score are somewhat new. Overall, the game is based on some numerological insights, hence potentially bringing a hindsight into the nature of numbers to the players.
 
+### __Technologies Used__
+- HTML
+- CSS
+- JavaScript
+
+![img](./Assets/ankh.png)
+
 ### Game rules and rationing:
 1. The object is to score the threshold of 21;
 2. Initializing with 14 free spins;
@@ -31,6 +38,7 @@ ___"You are onto a lucky charm today!"___
 
 C) If the total game score hit exactly 21 at any point, then the special message output is: "Behind the vale of tears, from the intuitive recognition, in plentitude and abundunce the thyself longs to meet the truth these symbols represent"
 
+![img](./Assets/kolovrat.png)
 
 ##### MVP (_Minimum Viable Product_) - Stretch & SWOT Analysis
 Here I set a couple of goals __MVP:__
