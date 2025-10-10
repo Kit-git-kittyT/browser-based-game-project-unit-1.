@@ -16,6 +16,7 @@ const dice3 = document.getElementById("box3")
 const dice4 = document.getElementById("box4")
 const dice5 = document.getElementById("box5")
 
+
 const scoreElement = document.getElementById("value")
 let score = 0
 
@@ -101,20 +102,17 @@ function matchingYathzee(diceValueArray) {
     }, {})
     return Object.keys(counts).filter(key => counts[key] >= 5).map(Number)
 }
-//Final Outcome
 
 //EventListeners
 spinButtonElement.addEventListener('click', () => {
     rollDice()
         numberOfSpinsElement.innerHTML = numberOfSpins
-    if (numberOfSpins===0){
+    if (numberOfSpins === 0 && score < 21){
         zeroNumbersElement.innerHTML = "Better Luck Next Time!"
-        spinButtonElement.disabled = true};
-});
-
-   // }else if ((numberOfSpins ===0) && (score > 21)){
-            //zeroNumbersElement.innerHTML = "You are onto a lucky charm today";&& (score < 21)
-   // }else ((numberOfSpins===0) && (score = 21))
-       // zeroNumbersElement.innerHTML = "See the World through a new lense - Discover the ancient symbols";
-       
-       
+        spinButtonElement.disabled = true}
+    else if(numberOfSpins === 0 && score > 21) {
+        zeroNumbersElement.innerHTML = "You are onto a lucky charm today" 
+        spinButtonElement.disabled = true}
+    else if( score === 21)
+    zeroNumbersElement.innerHTML = "Behind the vale of tears, from the intuitive recognition, in plentitude and abundunce the thyself longs to meet the truth these symbols represent";
+})

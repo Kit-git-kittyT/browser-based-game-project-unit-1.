@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap')
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Playwrite+DE+Grund+Guides&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
     box-sizing: border-box;
@@ -37,6 +38,28 @@ body {
  text-align: center;
 }
 
+#zero-spins-container{
+    display: flexbox;
+    flex-direction: column;
+};
+#spin-images{
+    display: flex;
+    flex-direction: row;
+    height :200px;
+    width: 50px;
+}
+.first-image{
+    width: 300px;
+    height: 450px;
+}
+.second-image{
+    width: 300px;
+    height: 450px;
+}
+.third-image{
+    width: 300px;
+    height: 450px;
+}
 #core{
     margin: 20px;
     padding: 10px;
@@ -68,6 +91,8 @@ body {
     align-content: stretch;
     justify-content: space-evenly;
     align-items: flex-start;
+    border: 7px solid rgb(193, 162, 38);
+    margin: 0 240px;
 }
 #spin{
     display: flex;
@@ -100,4 +125,16 @@ body {
 
 .box img {
     height: 50px;
+}
+
+.zero-spins-container {
+    display: flex;
+    justify-content: center;
+}
+#zero-spins{
+    text-align: center;
+    font-family: "Playwrite DE Grund Guides", cursive;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 1.15rem;
 }
