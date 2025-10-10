@@ -1,5 +1,7 @@
 # Project Unit No.1: Magic Yathzee
 
+## Deployed Version: https://kit-git-kittyt.github.io/browser-based-game-project-unit-1/
+
 __The core idea:__ _Welcome to the mind-reset game of Magic Yathzee!
 Our game seeks to provide a cool down, mood turn around, taste of entertainment.
 The combo of rationing and rules from the most prominent fortune games_
@@ -19,9 +21,7 @@ The prime idea is to catch the luck in a moment rolled out by the spin. Based on
 6. Double pairs sign up 2 pts to the score;
 7. Full house outcome signs up 3 pts  to the score;
 8. Four of a kind sign up 4 pts to the score;
-9. a) An ascending order scale of 1 to 5 scores 5 pts;
-    b) a discending order scale of 5 to 1 scores negative 5 pts;
-10. Yathzee (five of a kind) sign up 6 pts to the score, and add an extra spin.
+9. . Yathzee (five of a kind) sign up 6 pts to the score.
 
 #### Game-stop / Ending messages:
 A) If the ending score, when the number of spins hit '0' is less than (<) 21, then the ending message output is: ___"Better luck some other time!"___;
@@ -29,8 +29,8 @@ A) If the ending score, when the number of spins hit '0' is less than (<) 21, th
 B) If the ending score, when the number of spins hit '0' [__the game score is going to add up to an aggregate__] above (>) 21, the message output is:
 ___"You are onto a lucky charm today!"___
 
-C) If the total game score hit exactly 21 at any point, then the special message output is: "Display enlightement"
-(_In the case of a special outcome - there appears some multimedial content).
+C) If the total game score hit exactly 21 at any point, then the special message output is: "Behind the vale of tears, from the intuitive recognition, in plentitude and abundunce the thyself longs to meet the truth these symbols represent"
+
 
 ##### MVP (_Minimum Viable Product_) - Stretch & SWOT Analysis
 Here I set a couple of goals __MVP:__
@@ -40,9 +40,14 @@ Here I set a couple of goals __MVP:__
 
 __Stretch:__
 1. Explore importing somewhat more complex animation to the game;
-2. Updating  and developing the rules in the game to introduce more interactive 
+2. Updating  and developing the rules in the game to introduce more interactive (e.g. a) An ascending order scale of 1 to 5 scores 5 pts;
+    b) a discending order scale of 5 to 1 scores and a  negative one 5 pts;)
+3. Improve the change in the interface and make a neater design.
 
 >___SWOT Analysis___:
 a) Beware of not overcomplicating the code; keep the code dry; recognize the benefits and limitations of HTML/CSS/JavaScript syntacies, and write the code!
 b) It may be tricky to do it all in one 'go', build up the code and functions, get all the syntacies correctly at first!?
 c) This is a great learning opportunity via which I can consolidate the learning objective of Unit One.
+
+###### ___Learning Process Analysis___
+It has been an amazing journey creating a game of my own. Fundamentally, throughout this process I encountered many challenges, whilst the aforementioned being reflected in struggles with the technicalitties, the core learning process was taking place within. I started rewiring my thinking process, my assertivness to the syntax and alph-numerical logics evolved. In replicating what has been understood in the class and via guidance of my instructor I set the milestone for my code and general project. I would highlight the growth that took place in the greates crunch, where the concentration was about to break I seek support. There I got an insight in navigating properly through HTML, CSS and JavaScript.
