@@ -16,7 +16,6 @@ const dice3 = document.getElementById("box3")
 const dice4 = document.getElementById("box4")
 const dice5 = document.getElementById("box5")
 
-
 const scoreElement = document.getElementById("value")
 let score = 0
 
